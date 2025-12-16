@@ -1,0 +1,2223 @@
+2025-12-12 11:31:44 [-][-][-][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:722
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(722): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), NULL)
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(637): yii\db\Connection->createPdoInstance()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(370): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(657): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#13 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_users_ta...')
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('create', Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('create', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#20 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#21 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#22 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:648
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(370): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(657): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#11 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_users_ta...')
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('create', Array)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('create', Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#19 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#20 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'yii2basic'
+)
+
+2025-12-12 11:31:43 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'APPDATA' => 'C:\\Users\\zxcz\\AppData\\Roaming'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'ZXC'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_7336' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\zxcz'
+    'LOCALAPPDATA' => 'C:\\Users\\zxcz\\AppData\\Local'
+    'LOGONSERVER' => '\\\\ZXC'
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => 'C:\\xampp\\mysql\\bin'
+    'NUMBER_OF_PROCESSORS' => '12'
+    'OneDrive' => 'C:\\Users\\zxcz\\OneDrive'
+    'OPENSSL_CONF' => 'C:/xampp/apache/conf/openssl.cnf'
+    'OS' => 'Windows_NT'
+    'Path' => ';C:\\xampp\\;C:\\xampp\\php;C:\\xampp\\perl\\site\\bin;C:\\xampp\\perl\\bin;C:\\xampp\\apache\\bin;C:\\xampp\\mysql\\bin;C:\\xampp\\FileZillaFTP;C:\\xampp\\MercuryMail;C:\\xampp\\sendmail;C:\\xampp\\webalizer;C:\\xampp\\tomcat\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'PHPRC' => 'C:\\xampp\\php'
+    'PHP_PEAR_BIN_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_CFG_DIR' => 'C:\\xampp\\php\\cfg'
+    'PHP_PEAR_DATA_DIR' => 'C:\\xampp\\php\\data'
+    'PHP_PEAR_DOC_DIR' => 'C:\\xampp\\php\\docs'
+    'PHP_PEAR_INSTALL_DIR' => 'C:\\xampp\\php\\pear'
+    'PHP_PEAR_PHP_BIN' => 'C:\\xampp\\php\\php.exe'
+    'PHP_PEAR_SYSCONF_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_TEST_DIR' => 'C:\\xampp\\php\\tests'
+    'PHP_PEAR_WWW_DIR' => 'C:\\xampp\\php\\www'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 151 Stepping 5, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '9705'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PROMPT' => 'zxcz@ZXC$S$P$_#$S'
+    'PSModulePath' => 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\zxcz\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\xampp\\tmp'
+    'USERDOMAIN' => 'zxc'
+    'USERDOMAIN_ROAMINGPROFILE' => 'zxc'
+    'USERNAME' => 'zxcz'
+    'USERPROFILE' => 'C:\\Users\\zxcz'
+    'windir' => 'C:\\WINDOWS'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1765535503.1887
+    'REQUEST_TIME' => 1765535503
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate/create'
+        2 => 'create_users_table'
+    ]
+    'argc' => 3
+]
+2025-12-12 11:31:52 [-][-][-][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:722
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(722): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), NULL)
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(637): yii\db\Connection->createPdoInstance()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(211): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(908): yii\console\controllers\MigrateController->getMigrationHistory(NULL)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(183): yii\console\controllers\BaseMigrateController->getNewMigrations()
+#14 [internal function]: yii\console\controllers\BaseMigrateController->actionUp(0)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('', Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate', Array)
+#20 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate', Array)
+#21 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#22 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#23 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:648
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(211): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(908): yii\console\controllers\MigrateController->getMigrationHistory(NULL)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(183): yii\console\controllers\BaseMigrateController->getNewMigrations()
+#12 [internal function]: yii\console\controllers\BaseMigrateController->actionUp(0)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('', Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('', Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate', Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#20 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#21 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'yii2basic'
+)
+
+2025-12-12 11:31:52 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'APPDATA' => 'C:\\Users\\zxcz\\AppData\\Roaming'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'ZXC'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_7336' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\zxcz'
+    'LOCALAPPDATA' => 'C:\\Users\\zxcz\\AppData\\Local'
+    'LOGONSERVER' => '\\\\ZXC'
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => 'C:\\xampp\\mysql\\bin'
+    'NUMBER_OF_PROCESSORS' => '12'
+    'OneDrive' => 'C:\\Users\\zxcz\\OneDrive'
+    'OPENSSL_CONF' => 'C:/xampp/apache/conf/openssl.cnf'
+    'OS' => 'Windows_NT'
+    'Path' => ';C:\\xampp\\;C:\\xampp\\php;C:\\xampp\\perl\\site\\bin;C:\\xampp\\perl\\bin;C:\\xampp\\apache\\bin;C:\\xampp\\mysql\\bin;C:\\xampp\\FileZillaFTP;C:\\xampp\\MercuryMail;C:\\xampp\\sendmail;C:\\xampp\\webalizer;C:\\xampp\\tomcat\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'PHPRC' => 'C:\\xampp\\php'
+    'PHP_PEAR_BIN_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_CFG_DIR' => 'C:\\xampp\\php\\cfg'
+    'PHP_PEAR_DATA_DIR' => 'C:\\xampp\\php\\data'
+    'PHP_PEAR_DOC_DIR' => 'C:\\xampp\\php\\docs'
+    'PHP_PEAR_INSTALL_DIR' => 'C:\\xampp\\php\\pear'
+    'PHP_PEAR_PHP_BIN' => 'C:\\xampp\\php\\php.exe'
+    'PHP_PEAR_SYSCONF_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_TEST_DIR' => 'C:\\xampp\\php\\tests'
+    'PHP_PEAR_WWW_DIR' => 'C:\\xampp\\php\\www'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 151 Stepping 5, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '9705'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PROMPT' => 'zxcz@ZXC$S$P$_#$S'
+    'PSModulePath' => 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\zxcz\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\xampp\\tmp'
+    'USERDOMAIN' => 'zxc'
+    'USERDOMAIN_ROAMINGPROFILE' => 'zxc'
+    'USERNAME' => 'zxcz'
+    'USERPROFILE' => 'C:\\Users\\zxcz'
+    'windir' => 'C:\\WINDOWS'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1765535512.6217
+    'REQUEST_TIME' => 1765535512
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate'
+    ]
+    'argc' => 2
+]
+2025-12-12 11:31:54 [-][-][-][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:722
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(722): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), NULL)
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(637): yii\db\Connection->createPdoInstance()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(370): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(657): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#13 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_users_ta...')
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('create', Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('create', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#20 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#21 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#22 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'yii2basic' in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php:648
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1067): yii\db\Connection->open()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Connection.php(1054): yii\db\Connection->getMasterPdo()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(366): yii\db\Command->queryAll()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\mysql\Schema.php(134): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(756): yii\db\mysql\Schema->loadTableSchema('migration')
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\db\Schema.php(192): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(370): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(657): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#11 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_users_ta...')
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('create', Array)
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('create', Array)
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#19 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#20 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'yii2basic'
+)
+
+2025-12-12 11:31:54 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'APPDATA' => 'C:\\Users\\zxcz\\AppData\\Roaming'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'ZXC'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_7336' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\zxcz'
+    'LOCALAPPDATA' => 'C:\\Users\\zxcz\\AppData\\Local'
+    'LOGONSERVER' => '\\\\ZXC'
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => 'C:\\xampp\\mysql\\bin'
+    'NUMBER_OF_PROCESSORS' => '12'
+    'OneDrive' => 'C:\\Users\\zxcz\\OneDrive'
+    'OPENSSL_CONF' => 'C:/xampp/apache/conf/openssl.cnf'
+    'OS' => 'Windows_NT'
+    'Path' => ';C:\\xampp\\;C:\\xampp\\php;C:\\xampp\\perl\\site\\bin;C:\\xampp\\perl\\bin;C:\\xampp\\apache\\bin;C:\\xampp\\mysql\\bin;C:\\xampp\\FileZillaFTP;C:\\xampp\\MercuryMail;C:\\xampp\\sendmail;C:\\xampp\\webalizer;C:\\xampp\\tomcat\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'PHPRC' => 'C:\\xampp\\php'
+    'PHP_PEAR_BIN_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_CFG_DIR' => 'C:\\xampp\\php\\cfg'
+    'PHP_PEAR_DATA_DIR' => 'C:\\xampp\\php\\data'
+    'PHP_PEAR_DOC_DIR' => 'C:\\xampp\\php\\docs'
+    'PHP_PEAR_INSTALL_DIR' => 'C:\\xampp\\php\\pear'
+    'PHP_PEAR_PHP_BIN' => 'C:\\xampp\\php\\php.exe'
+    'PHP_PEAR_SYSCONF_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_TEST_DIR' => 'C:\\xampp\\php\\tests'
+    'PHP_PEAR_WWW_DIR' => 'C:\\xampp\\php\\www'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 151 Stepping 5, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '9705'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PROMPT' => 'zxcz@ZXC$S$P$_#$S'
+    'PSModulePath' => 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\zxcz\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\xampp\\tmp'
+    'USERDOMAIN' => 'zxc'
+    'USERDOMAIN_ROAMINGPROFILE' => 'zxc'
+    'USERNAME' => 'zxcz'
+    'USERPROFILE' => 'C:\\Users\\zxcz'
+    'windir' => 'C:\\WINDOWS'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1765535514.704
+    'REQUEST_TIME' => 1765535514
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate/create'
+        2 => 'create_users_table'
+    ]
+    'argc' => 3
+]
+2025-12-12 11:40:18 [-][-][-][error][ParseError] ParseError: Unclosed '{' on line 9 in C:\xampp\htdocs\mini_gallery\migrations\m251212_103324_create_images_table.php:54
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\MigrateController.php(197): yii\console\controllers\BaseMigrateController->includeMigrationFile('m251212_103324_...')
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(757): yii\console\controllers\MigrateController->createMigration('m251212_103324_...')
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(216): yii\console\controllers\BaseMigrateController->migrateUp('m251212_103324_...')
+#3 [internal function]: yii\console\controllers\BaseMigrateController->actionUp(0)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Controller.php(180): yii\base\Controller->runAction('', Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\console\Controller->runAction('', Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\console\Application->handleRequest(Object(yii\console\Request))
+#11 C:\xampp\htdocs\mini_gallery\yii(20): yii\base\Application->run()
+#12 {main}
+2025-12-12 11:40:15 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'APPDATA' => 'C:\\Users\\zxcz\\AppData\\Roaming'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'ZXC'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_7336' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\zxcz'
+    'LOCALAPPDATA' => 'C:\\Users\\zxcz\\AppData\\Local'
+    'LOGONSERVER' => '\\\\ZXC'
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => 'C:\\xampp\\mysql\\bin'
+    'NUMBER_OF_PROCESSORS' => '12'
+    'OneDrive' => 'C:\\Users\\zxcz\\OneDrive'
+    'OPENSSL_CONF' => 'C:/xampp/apache/conf/openssl.cnf'
+    'OS' => 'Windows_NT'
+    'Path' => ';C:\\xampp\\;C:\\xampp\\php;C:\\xampp\\perl\\site\\bin;C:\\xampp\\perl\\bin;C:\\xampp\\apache\\bin;C:\\xampp\\mysql\\bin;C:\\xampp\\FileZillaFTP;C:\\xampp\\MercuryMail;C:\\xampp\\sendmail;C:\\xampp\\webalizer;C:\\xampp\\tomcat\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'PHPRC' => 'C:\\xampp\\php'
+    'PHP_PEAR_BIN_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_CFG_DIR' => 'C:\\xampp\\php\\cfg'
+    'PHP_PEAR_DATA_DIR' => 'C:\\xampp\\php\\data'
+    'PHP_PEAR_DOC_DIR' => 'C:\\xampp\\php\\docs'
+    'PHP_PEAR_INSTALL_DIR' => 'C:\\xampp\\php\\pear'
+    'PHP_PEAR_PHP_BIN' => 'C:\\xampp\\php\\php.exe'
+    'PHP_PEAR_SYSCONF_DIR' => 'C:\\xampp\\php'
+    'PHP_PEAR_TEST_DIR' => 'C:\\xampp\\php\\tests'
+    'PHP_PEAR_WWW_DIR' => 'C:\\xampp\\php\\www'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 151 Stepping 5, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '9705'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PROMPT' => 'zxcz@ZXC$S$P$_#$S'
+    'PSModulePath' => 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\zxcz\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\xampp\\tmp'
+    'USERDOMAIN' => 'zxc'
+    'USERDOMAIN_ROAMINGPROFILE' => 'zxc'
+    'USERNAME' => 'zxcz'
+    'USERPROFILE' => 'C:\\Users\\zxcz'
+    'windir' => 'C:\\WINDOWS'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1765536015.4699
+    'REQUEST_TIME' => 1765536015
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate'
+    ]
+    'argc' => 2
+]
+2025-12-12 12:07:07 [::1][-][-][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: yii\web\Request::cookieValidationKey must be configured with a secret key. in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Request.php:1760
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Request.php(1742): yii\web\Request->loadCookies()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\User.php(622): yii\web\Request->getCookies()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\User.php(339): yii\web\User->getIdentityAndDurationFromCookie()
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\User.php(758): yii\web\User->loginByCookie()
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\User.php(207): yii\web\User->renewAuthStatus()
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\User.php(385): yii\web\User->getIdentity()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Component.php(139): yii\web\User->getIsGuest()
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2-debug\src\panels\UserPanel.php(84): yii\base\Component->__get('isGuest')
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\BaseObject.php(112): yii\debug\panels\UserPanel->init()
+#9 [internal function]: yii\base\BaseObject->__construct(Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\di\Container.php(425): ReflectionClass->newInstanceArgs(Array)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('yii\\debug\\panel...', Array, Array)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('yii\\debug\\panel...', Array, Array)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2-debug\src\Module.php(265): yii\BaseYii::createObject(Array)
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2-debug\src\Module.php(237): yii\debug\Module->initPanels()
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\BaseObject.php(112): yii\debug\Module->init()
+#16 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(164): yii\base\BaseObject->__construct(Array)
+#17 [internal function]: yii\base\Module->__construct('debug', Object(yii\web\Application), Array)
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\di\Container.php(417): ReflectionClass->newInstanceArgs(Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('yii\\debug\\Modul...', Array, Array)
+#20 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('yii\\debug\\Modul...', Array, Array)
+#21 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(448): yii\BaseYii::createObject(Array, Array)
+#22 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(316): yii\base\Module->getModule('debug')
+#23 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(69): yii\base\Application->bootstrap()
+#24 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(274): yii\web\Application->bootstrap()
+#25 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\BaseObject.php(112): yii\base\Application->init()
+#26 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(207): yii\base\BaseObject->__construct(Array)
+#27 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->__construct(Array)
+#28 {main}
+2025-12-12 12:07:07 [::1][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '50966'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/mini_gallery/web/'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765537627.3903
+    'REQUEST_TIME' => 1765537627
+]
+2025-12-12 12:07:18 [::1][-][-][error][Error] Error: Class "yii\bootstrap4\NavBar" not found in C:\xampp\htdocs\mini_gallery\views\layouts\main.php:7
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(428): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(414): yii\base\Controller->renderContent('\n<div class="si...')
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(50): yii\base\Controller->render('login', Array)
+#5 [internal function]: app\controllers\SiteController->actionLogin()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('login', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/login', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 12:07:17 [::1][-][-][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '53450'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765537637.526
+    'REQUEST_TIME' => 1765537637
+]
+2025-12-12 12:16:15 [::1][-][-][error][Error] Error: Class "yii\bootstrap\NavBar" not found in C:\xampp\htdocs\mini_gallery\views\layouts\main.php:32
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(428): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(414): yii\base\Controller->renderContent('\n<div class="si...')
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(50): yii\base\Controller->render('login', Array)
+#5 [internal function]: app\controllers\SiteController->actionLogin()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('login', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/login', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 12:16:14 [::1][-][-][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '53236'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538174.4515
+    'REQUEST_TIME' => 1765538174
+]
+2025-12-12 12:17:23 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Unknown scenario: register in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Model.php:379
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(71): yii\base\Model->validate()
+#1 [internal function]: app\controllers\SiteController->actionRegister()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#8 {main}
+2025-12-12 12:17:23 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = [
+    '_csrf' => 'KYreZVVpGlnyIUoaFMk-jzbr_ZRhT_-4ZeOekXLX3XFrzuYKH1BNaZoSf0xcrWvEboSQ9gM9mY8qqtH8BLaPRw=='
+    'User' => [
+        'username' => 'dasdasdas'
+        'email' => 'adsdasdasd@dasdasd.com'
+        'password_hash' => 'asdasdasdSs'
+    ]
+    'register-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '221'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Fregister'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '56309'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538243.4813
+    'REQUEST_TIME' => 1765538243
+]
+2025-12-12 12:20:42 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][yii\base\ErrorException:64] yii\base\ErrorException: Cannot redeclare app\controllers\SiteController::actionRegister() in C:\xampp\htdocs\mini_gallery\controllers\SiteController.php:92
+Stack trace:
+#0 [internal function]: yii\base\ErrorHandler->handleFatalError()
+#1 {main}
+2025-12-12 12:20:42 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = [
+    '_csrf' => 'KYreZVVpGlnyIUoaFMk-jzbr_ZRhT_-4ZeOekXLX3XFrzuYKH1BNaZoSf0xcrWvEboSQ9gM9mY8qqtH8BLaPRw=='
+    'User' => [
+        'username' => 'dasdasdas'
+        'email' => 'adsdasdasd@dasdasd.com'
+        'password_hash' => 'asdasdasdSs'
+    ]
+    'register-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '221'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Fregister'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '50922'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538442.098
+    'REQUEST_TIME' => 1765538442
+]
+2025-12-12 12:21:16 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Class "yii\bootstrap\ActiveForm" not found in C:\xampp\htdocs\mini_gallery\views\site\register.php:17
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('register', Array, Object(app\controllers\SiteController))
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(81): yii\base\Controller->render('register', Array)
+#5 [internal function]: app\controllers\SiteController->actionRegister()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 12:21:16 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = [
+    '_csrf' => 'KYreZVVpGlnyIUoaFMk-jzbr_ZRhT_-4ZeOekXLX3XFrzuYKH1BNaZoSf0xcrWvEboSQ9gM9mY8qqtH8BLaPRw=='
+    'User' => [
+        'username' => 'dasdasdas'
+        'email' => 'adsdasdasd@dasdasd.com'
+        'password_hash' => 'asdasdasdSs'
+    ]
+    'register-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '221'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Fregister'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '55596'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538476.5302
+    'REQUEST_TIME' => 1765538476
+]
+2025-12-12 12:21:18 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Class "yii\bootstrap\ActiveForm" not found in C:\xampp\htdocs\mini_gallery\views\site\register.php:17
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('register', Array, Object(app\controllers\SiteController))
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(81): yii\base\Controller->render('register', Array)
+#5 [internal function]: app\controllers\SiteController->actionRegister()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 12:21:18 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Fregister'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '63772'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538478.5316
+    'REQUEST_TIME' => 1765538478
+]
+2025-12-12 12:21:21 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Class "yii\bootstrap\ActiveForm" not found in C:\xampp\htdocs\mini_gallery\views\site\register.php:17
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('register', Array, Object(app\controllers\SiteController))
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(81): yii\base\Controller->render('register', Array)
+#5 [internal function]: app\controllers\SiteController->actionRegister()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 12:21:21 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '62645'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765538481.3055
+    'REQUEST_TIME' => 1765538481
+]
+2025-12-12 13:20:01 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Class "yii\bootstrap\ActiveForm" not found in C:\xampp\htdocs\mini_gallery\views\site\register.php:17
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\SiteController))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('register', Array, Object(app\controllers\SiteController))
+#4 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(81): yii\base\Controller->render('register', Array)
+#5 [internal function]: app\controllers\SiteController->actionRegister()
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#11 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#12 {main}
+2025-12-12 13:20:01 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '59642'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765542001.7292
+    'REQUEST_TIME' => 1765542001
+]
+2025-12-12 15:08:33 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Undefined constant app\models\User::SCENARIO_REGISTER in C:\xampp\htdocs\mini_gallery\controllers\SiteController.php:69
+Stack trace:
+#0 [internal function]: app\controllers\SiteController->actionRegister()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#7 {main}
+2025-12-12 15:08:33 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '55031'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765548513.319
+    'REQUEST_TIME' => 1765548513
+]
+2025-12-12 15:35:07 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Undefined constant app\models\User::SCENARIO_REGISTER in C:\xampp\htdocs\mini_gallery\controllers\SiteController.php:69
+Stack trace:
+#0 [internal function]: app\controllers\SiteController->actionRegister()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#7 {main}
+2025-12-12 15:35:07 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '55454'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765550107.8841
+    'REQUEST_TIME' => 1765550107
+]
+2025-12-12 15:35:08 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][Error] Error: Undefined constant app\models\User::SCENARIO_REGISTER in C:\xampp\htdocs\mini_gallery\controllers\SiteController.php:69
+Stack trace:
+#0 [internal function]: app\controllers\SiteController->actionRegister()
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#7 {main}
+2025-12-12 15:35:08 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '55728'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765550108.6042
+    'REQUEST_TIME' => 1765550108
+]
+2025-12-12 15:37:51 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][ParseError] ParseError: syntax error, unexpected end of file in C:\xampp\htdocs\mini_gallery\models\User.php:117
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(68): yii\BaseYii::autoload('app\\models\\User')
+#1 [internal function]: app\controllers\SiteController->actionRegister()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#8 {main}
+2025-12-12 15:37:51 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '49363'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765550271.2572
+    'REQUEST_TIME' => 1765550271
+]
+2025-12-12 15:37:51 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][ParseError] ParseError: syntax error, unexpected end of file in C:\xampp\htdocs\mini_gallery\models\User.php:117
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(68): yii\BaseYii::autoload('app\\models\\User')
+#1 [internal function]: app\controllers\SiteController->actionRegister()
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('register', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/register', Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#8 {main}
+2025-12-12 15:37:51 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/register'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '59788'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fregister'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Fregister'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765550271.9146
+    'REQUEST_TIME' => 1765550271
+]
+2025-12-12 15:46:28 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\models\User.php(88): yii\base\Security->validatePassword('adminadmin', '')
+#1 C:\xampp\htdocs\mini_gallery\models\LoginForm.php(38): app\models\User->validatePassword('adminadmin')
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\validators\InlineValidator.php(77): app\models\LoginForm->validatePassword('password', NULL, Object(yii\validators\InlineValidator), 'adminadmin')
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\validators\Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(app\models\LoginForm), 'password')
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Model.php(389): yii\validators\Validator->validateAttributes(Object(app\models\LoginForm), Array)
+#5 C:\xampp\htdocs\mini_gallery\models\LoginForm.php(46): yii\base\Model->validate()
+#6 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(46): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('login', Array)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/login', Array)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2025-12-12 15:46:28 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = [
+    '_csrf' => 'HJedxgXmHqlr9zCEA2grJX4nsYLCekm_xny-8Cmjn9Ne06WpT99JmQPEBdJLDH5uJkjc4KAIL4iJNfGdX8LN5Q=='
+    'LoginForm' => [
+        'email' => 'admin@admin.admin'
+        'password' => 'adminadmin'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '244'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '49411'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765550788.3491
+    'REQUEST_TIME' => 1765550788
+]
+2025-12-12 15:54:31 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\models\User.php(88): yii\base\Security->validatePassword('adminadmin', '')
+#1 C:\xampp\htdocs\mini_gallery\models\LoginForm.php(38): app\models\User->validatePassword('adminadmin')
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\validators\InlineValidator.php(77): app\models\LoginForm->validatePassword('password', NULL, Object(yii\validators\InlineValidator), 'adminadmin')
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\validators\Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(app\models\LoginForm), 'password')
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Model.php(389): yii\validators\Validator->validateAttributes(Object(app\models\LoginForm), Array)
+#5 C:\xampp\htdocs\mini_gallery\models\LoginForm.php(46): yii\base\Model->validate()
+#6 C:\xampp\htdocs\mini_gallery\controllers\SiteController.php(46): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('login', Array)
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('site/login', Array)
+#12 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2025-12-12 15:54:31 [::1][-][v7a7mdd3jv2dla7tiltp73noo0][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = [
+    '_csrf' => 'HJedxgXmHqlr9zCEA2grJX4nsYLCekm_xny-8Cmjn9Ne06WpT99JmQPEBdJLDH5uJkjc4KAIL4iJNfGdX8LN5Q=='
+    'LoginForm' => [
+        'email' => 'admin@admin.admin'
+        'password' => 'adminadmin'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6\";}'
+    'PHPSESSID' => 'v7a7mdd3jv2dla7tiltp73noo0'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '244'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=2ae95fe7790f7545d0af2198e0cf8a4e4498d77053aa565f3df2bc206905219aa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22BD8oJ9W0h35VHdUKXombbrf7OIOmvaR6%22%3B%7D; PHPSESSID=v7a7mdd3jv2dla7tiltp73noo0'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '55120'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765551271.1448
+    'REQUEST_TIME' => 1765551271
+]
+2025-12-14 09:55:30 [::1][5][igtrs7r60isai9akohpm6cbuq5][error][Error] Error: Call to undefined function app\models\imagecreatefromjpeg() in C:\xampp\htdocs\mini_gallery\models\Image.php:121
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\models\Image.php(101): app\models\Image->createThumbnail()
+#1 C:\xampp\htdocs\mini_gallery\views\gallery\index.php(57): app\models\Image->getThumbUrl()
+#2 [internal function]: yii\base\View->{closure}(Object(app\models\Image), 1, 0, Object(yii\grid\DataColumn))
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\DataColumn.php(252): call_user_func(Object(Closure), Object(app\models\Image), 1, 0, Object(yii\grid\DataColumn))
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\DataColumn.php(266): yii\grid\DataColumn->getDataCellValue(Object(app\models\Image), 1, 0)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\Column.php(111): yii\grid\DataColumn->renderDataCellContent(Object(app\models\Image), 1, 0)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\GridView.php(525): yii\grid\Column->renderDataCell(Object(app\models\Image), 1, 0)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\GridView.php(494): yii\grid\GridView->renderTableRow(Object(app\models\Image), 1, 0)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\GridView.php(358): yii\grid\GridView->renderTableBody()
+#9 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\widgets\BaseListView.php(160): yii\grid\GridView->renderItems()
+#10 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\GridView.php(326): yii\widgets\BaseListView->renderSection('{items}')
+#11 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\widgets\BaseListView.php(135): yii\grid\GridView->renderSection('{items}')
+#12 [internal function]: yii\widgets\BaseListView->yii\widgets\{closure}(Array)
+#13 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\widgets\BaseListView.php(134): preg_replace_callback('/{\\w+}/', Object(Closure), '{summary}\n{item...')
+#14 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\grid\GridView.php(301): yii\widgets\BaseListView->run()
+#15 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Widget.php(149): yii\grid\GridView->run()
+#16 C:\xampp\htdocs\mini_gallery\views\gallery\index.php(47): yii\base\Widget::widget(Array)
+#17 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(348): require('C:\\xampp\\htdocs...')
+#18 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#19 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\GalleryController))
+#20 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\GalleryController))
+#21 C:\xampp\htdocs\mini_gallery\controllers\GalleryController.php(53): yii\base\Controller->render('index', Array)
+#22 [internal function]: app\controllers\GalleryController->actionIndex()
+#23 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#24 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#25 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#26 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('gallery/index', Array)
+#27 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#28 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#29 {main}
+2025-12-14 09:55:29 [::1][5][igtrs7r60isai9akohpm6cbuq5][info][application] $_GET = [
+    'r' => 'gallery/index'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity' => 'efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a:2:{i:0;s:9:\"_identity\";i:1;s:46:\"[5,\"bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp\",2592000]\";}'
+    'PHPSESSID' => 'igtrs7r60isai9akohpm6cbuq5'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 5
+    '__authKey' => 'bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_identity=efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp%22%2C2592000%5D%22%3B%7D; PHPSESSID=igtrs7r60isai9akohpm6cbuq5'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '51657'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gallery%2Findex'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=gallery%2Findex'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765702529.6376
+    'REQUEST_TIME' => 1765702529
+]
+2025-12-14 10:06:53 [::1][5][igtrs7r60isai9akohpm6cbuq5][error][yii\base\ViewNotFoundException] yii\base\ViewNotFoundException: The view file does not exist: C:\xampp\htdocs\mini_gallery\views\gallery\update.php in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php:234
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\GalleryController))
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('update', Array, Object(app\controllers\GalleryController))
+#2 C:\xampp\htdocs\mini_gallery\controllers\GalleryController.php(136): yii\base\Controller->render('update', Array)
+#3 [internal function]: app\controllers\GalleryController->actionUpdate('1')
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('update', Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('gallery/update', Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#9 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#10 {main}
+2025-12-14 10:06:53 [::1][5][igtrs7r60isai9akohpm6cbuq5][info][application] $_GET = [
+    'r' => 'gallery/update'
+    'id' => '1'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity' => 'efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a:2:{i:0;s:9:\"_identity\";i:1;s:46:\"[5,\"bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp\",2592000]\";}'
+    'PHPSESSID' => 'igtrs7r60isai9akohpm6cbuq5'
+    '_csrf' => '30f8fe555f8de7e13e99ffebfd179add79f1d713091fd116504938dfd5c030e7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"VHTLlm2pLzaRSHVOzIvVu9pjh6RhGJbu\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 5
+    '__authKey' => 'bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=gallery%2Fview&id=1'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_identity=efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp%22%2C2592000%5D%22%3B%7D; PHPSESSID=igtrs7r60isai9akohpm6cbuq5; _csrf=30f8fe555f8de7e13e99ffebfd179add79f1d713091fd116504938dfd5c030e7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22VHTLlm2pLzaRSHVOzIvVu9pjh6RhGJbu%22%3B%7D'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '50454'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gallery%2Fupdate&id=1'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=gallery%2Fupdate&id=1'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765703213.066
+    'REQUEST_TIME' => 1765703213
+]
+2025-12-14 10:07:40 [::1][5][igtrs7r60isai9akohpm6cbuq5][error][yii\base\ViewNotFoundException] yii\base\ViewNotFoundException: The view file does not exist: C:\xampp\htdocs\mini_gallery\views\gallery\update.php in C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php:234
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(app\controllers\GalleryController))
+#1 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('update', Array, Object(app\controllers\GalleryController))
+#2 C:\xampp\htdocs\mini_gallery\controllers\GalleryController.php(136): yii\base\Controller->render('update', Array)
+#3 [internal function]: app\controllers\GalleryController->actionUpdate('2')
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('update', Array)
+#7 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('gallery/update', Array)
+#8 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#9 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#10 {main}
+2025-12-14 10:07:40 [::1][5][igtrs7r60isai9akohpm6cbuq5][info][application] $_GET = [
+    'r' => 'gallery/update'
+    'id' => '2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity' => 'efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a:2:{i:0;s:9:\"_identity\";i:1;s:46:\"[5,\"bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp\",2592000]\";}'
+    'PHPSESSID' => 'igtrs7r60isai9akohpm6cbuq5'
+    '_csrf' => '30f8fe555f8de7e13e99ffebfd179add79f1d713091fd116504938dfd5c030e7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"VHTLlm2pLzaRSHVOzIvVu9pjh6RhGJbu\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 5
+    '__authKey' => 'bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=gallery%2Fview&id=2'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_identity=efcd793fe06f54654a609b065e536dc3d734f7bfee4442926dea0b2c8ca7f173a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22bM1hdk9LZt0yIJsWNVRuF8LTzOCsFNpp%22%2C2592000%5D%22%3B%7D; PHPSESSID=igtrs7r60isai9akohpm6cbuq5; _csrf=30f8fe555f8de7e13e99ffebfd179add79f1d713091fd116504938dfd5c030e7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22VHTLlm2pLzaRSHVOzIvVu9pjh6RhGJbu%22%3B%7D'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '64976'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gallery%2Fupdate&id=2'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=gallery%2Fupdate&id=2'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765703260.8175
+    'REQUEST_TIME' => 1765703260
+]
+2025-12-14 12:12:27 [::1][6][tqc14vbplb0f1qaslfm4ii8tu1][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Изображение не найдено. in C:\xampp\htdocs\mini_gallery\controllers\GalleryController.php:202
+Stack trace:
+#0 C:\xampp\htdocs\mini_gallery\controllers\GalleryController.php(62): app\controllers\GalleryController->findModel('5')
+#1 [internal function]: app\controllers\GalleryController->actionView('5')
+#2 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('view', Array)
+#5 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('gallery/view', Array)
+#6 C:\xampp\htdocs\mini_gallery\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\mini_gallery\web\index.php(12): yii\base\Application->run()
+#8 {main}
+2025-12-14 12:12:27 [::1][6][tqc14vbplb0f1qaslfm4ii8tu1][info][application] $_GET = [
+    'r' => 'gallery/view'
+    'id' => '5'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => 'tqc14vbplb0f1qaslfm4ii8tu1'
+    '_csrf' => 'a31d7e33ed1f12e58b2e223fd3fba832fffaaaabe3ed1b28ab5dc2a63e83099ea:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"YZyRYJ07zhGicPEmqcV_y3Rz-5GGhCpi\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost/mini_gallery/web/index.php?r=gallery%2Fview&id=5'
+    '__id' => 6
+    '__authKey' => 'F37CfmRUDC1KfmO3LqyiaRZZ-2rwdsdj'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_REFERER' => 'http://localhost/mini_gallery/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => 'PHPSESSID=tqc14vbplb0f1qaslfm4ii8tu1; _csrf=a31d7e33ed1f12e58b2e223fd3fba832fffaaaabe3ed1b28ab5dc2a63e83099ea%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22YZyRYJ07zhGicPEmqcV_y3Rz-5GGhCpi%22%3B%7D'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft\\jdk-17.0.17.10-hotspot\\bin;C:\\Users\\zxcz\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\zxcz\\AppData\\Local\\Programs\\Microsoft VS Code\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/mini_gallery/web/index.php'
+    'REMOTE_PORT' => '53929'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gallery%2Fview&id=5'
+    'REQUEST_URI' => '/mini_gallery/web/index.php?r=gallery%2Fview&id=5'
+    'SCRIPT_NAME' => '/mini_gallery/web/index.php'
+    'PHP_SELF' => '/mini_gallery/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1765710747.5785
+    'REQUEST_TIME' => 1765710747
+]
